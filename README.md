@@ -24,3 +24,9 @@ __________________________
 ㅤ[NMGT/TheSectoredFloors](https://github.com/TheSectoredFloors)
 
 ㅤ[Hyperlaser/uglii](https://github.com/uglii)
+
+ㅤ......................................................................................................................................................................................................................
+
+ㅤㅤ***MY TWO TIME SPOTIFY PLAYLIST (Has over 140 songs!)***
+
+ㅤㅤhttps://open.spotify.com/playlist/6kqiHMNrs19fNfBRJ2DumD?si=58d8ef84c0bb4252
