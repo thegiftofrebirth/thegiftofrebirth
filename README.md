@@ -27,6 +27,12 @@ __________________________
 
 ㅤ......................................................................................................................................................................................................................
 
-ㅤㅤ***MY TWO TIME SPOTIFY PLAYLIST (Has over 140 songs!)***
+ㅤㅤOh, and...
 
-ㅤㅤhttps://open.spotify.com/playlist/6kqiHMNrs19fNfBRJ2DumD?si=58d8ef84c0bb4252
+ㅤㅤIf you believe you recognize me, this is the skin I am most of the time!
+
+ㅤㅤ<img width="299" height="295" alt="image" src="https://github.com/user-attachments/assets/3c4a0028-e98d-446e-a86d-54241ce10279" />
+
+ㅤㅤI'm usually around docks or lab roleplays, so thats most likely why you saw me before.
+
+ㅤㅤIn case someone stole/colorpicked my skin, just know I always have my github attached to my skins!
