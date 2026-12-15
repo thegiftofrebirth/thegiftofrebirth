@@ -31,7 +31,7 @@ __________________________
 
 ㅤㅤIf you believe you recognize me, this is the skin I am most of the time!
 
-ㅤㅤ<img width="299" height="295" alt="image" src="https://github.com/user-attachments/assets/3c4a0028-e98d-446e-a86d-54241ce10279" />
+ㅤㅤ<img width="275" height="295" alt="image" src="https://github.com/user-attachments/assets/8a4e929b-7f94-4454-9a03-52534bbf4a61" />
 
 ㅤㅤI'm usually around docks or lab roleplays, so thats most likely why you saw me before.
 
